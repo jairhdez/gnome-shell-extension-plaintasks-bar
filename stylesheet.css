@@ -1,0 +1,110 @@
+.plaintasks-box {
+    spacing: 4px;
+}
+
+.plaintasks-label {
+    font-feature-settings: "tnum";
+    padding-right: 4px;
+}
+
+/* Dropdown section titles and details */
+.plaintasks-section-title {
+    font-weight: bold;
+    color: #cccccc;
+}
+
+.plaintasks-header {
+    color: #aaaaaa;
+    font-size: 0.9em;
+}
+
+.plaintasks-bar-line {
+    padding-left: 12px;
+    font-family: monospace;
+}
+
+.plaintasks-detail {
+    padding-left: 12px;
+    color: #aaaaaa;
+    font-size: 0.9em;
+}
+
+.plaintasks-spacer {
+    min-height: 8px;
+    padding: 0;
+}
+
+/* Period selector */
+.plaintasks-period-box {
+    spacing: 4px;
+    padding: 2px 8px;
+}
+
+.plaintasks-period-button {
+    padding: 2px 10px;
+    border-radius: 6px;
+    color: #cccccc;
+}
+
+.plaintasks-period-button:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.plaintasks-period-active {
+    background-color: rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+    font-weight: bold;
+}
+
+/* Project group header */
+.plaintasks-project {
+    font-weight: bold;
+    color: #dddddd;
+    padding-left: 6px;
+}
+
+.plaintasks-project-active {
+    color: #6fd3ff;
+}
+
+/* Task rows */
+.plaintasks-task-box {
+    spacing: 6px;
+    padding-left: 12px;
+}
+
+.plaintasks-check {
+    width: 18px;
+    height: 18px;
+    border-radius: 4px;
+    color: #cccccc;
+}
+
+.plaintasks-check:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+}
+
+/* Dimmed task description shown under the title (SPEC §8.2 plan B) */
+.plaintasks-note {
+    padding-top: 2px;
+    padding-left: 2px;
+    color: #b0b0b0;
+    font-size: 0.85em;
+    font-style: italic;
+}
+
+/* Priority colors (only color changes; order stays file order) */
+.plaintasks-prio-critical {
+    color: #ff4040;
+    font-weight: bold;
+}
+
+.plaintasks-prio-high {
+    color: #ff7800;
+}
+
+.plaintasks-prio-low {
+    color: #888888;
+}
+

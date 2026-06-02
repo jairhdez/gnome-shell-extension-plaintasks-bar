@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <g fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- checked item: checkmark + task line -->
+    <path d="M1.5 4 L2.9 5.4 L5.2 2.6"/>
+    <line x1="7.5" y1="4" x2="14.5" y2="4"/>
+    <!-- item 2: bullet + task line -->
+    <line x1="1.8" y1="8" x2="4.3" y2="8"/>
+    <line x1="7.5" y1="8" x2="14.5" y2="8"/>
+    <!-- item 3: bullet + task line -->
+    <line x1="1.8" y1="12" x2="4.3" y2="12"/>
+    <line x1="7.5" y1="12" x2="14.5" y2="12"/>
+  </g>
+</svg>

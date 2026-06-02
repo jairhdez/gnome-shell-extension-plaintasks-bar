@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="plaintasks-bar">
+
+  <enum id="org.gnome.shell.extensions.plaintasks-bar.period">
+    <value value="0" nick="today"/>
+    <value value="1" nick="week"/>
+    <value value="2" nick="month"/>
+    <value value="3" nick="global"/>
+  </enum>
+
+  <enum id="org.gnome.shell.extensions.plaintasks-bar.label-format">
+    <value value="0" nick="percent"/>
+    <value value="1" nick="fraction"/>
+  </enum>
+
+  <enum id="org.gnome.shell.extensions.plaintasks-bar.panel-scope">
+    <value value="0" nick="global"/>
+    <value value="1" nick="period"/>
+  </enum>
+
+  <schema id="org.gnome.shell.extensions.plaintasks-bar"
+          path="/org/gnome/shell/extensions/plaintasks-bar/">
+
+    <key name="todo-file-name" type="s">
+      <default>'tasks.todo'</default>
+      <summary>Todo file name</summary>
+      <description>Name of the .todo file inside the Documents folder.</description>
+    </key>
+
+    <key name="todo-file-path" type="s">
+      <default>''</default>
+      <summary>Absolute todo file path</summary>
+      <description>If not empty, this absolute path takes priority over the Documents folder + file name.</description>
+    </key>
+
+    <key name="panel-title-max-chars" type="i">
+      <default>50</default>
+      <range min="10" max="200"/>
+      <summary>Max title characters in the menu</summary>
+      <description>Task titles longer than this are truncated with an ellipsis.</description>
+    </key>
+
+    <key name="default-period" enum="org.gnome.shell.extensions.plaintasks-bar.period">
+      <default>'global'</default>
+      <summary>Default period</summary>
+      <description>Initial period selection: today, week, month or global.</description>
+    </key>
+
+    <key name="show-description-tooltip" type="b">
+      <default>true</default>
+      <summary>Show description as tooltip</summary>
+      <description>Show task notes as a tooltip (falls back to a dimmed line if unsupported).</description>
+    </key>
+
+    <key name="count-archived" type="b">
+      <default>true</default>
+      <summary>Count archived tasks</summary>
+      <description>Include tasks under the Archive: section in the done/total progress.</description>
+    </key>
+
+    <key name="sublime-command" type="s">
+      <default>'subl'</default>
+      <summary>Sublime Text command</summary>
+      <description>Command used to open the file (launched directly, never via a shell).</description>
+    </key>
+
+    <key name="panel-label-format" enum="org.gnome.shell.extensions.plaintasks-bar.label-format">
+      <default>'percent'</default>
+      <summary>Panel percentage format</summary>
+      <description>Show the global progress as a percentage (73%) or a fraction (95/129).</description>
+    </key>
+
+    <key name="panel-scope" enum="org.gnome.shell.extensions.plaintasks-bar.panel-scope">
+      <default>'period'</default>
+      <summary>Panel progress scope</summary>
+      <description>Whether the top-bar progress reflects the whole file (global, constant) or the period selected in the menu (today/week/month/all).</description>
+    </key>
+
+    <key name="panel-desc-max-chars" type="i">
+      <default>80</default>
+      <range min="20" max="200"/>
+      <summary>Max description characters in the menu</summary>
+      <description>Task descriptions (notes) longer than this are truncated with an ellipsis; the description is always shown on a single line.</description>
+    </key>
+
+  </schema>
+</schemalist>
