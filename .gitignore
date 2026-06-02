@@ -1,0 +1,19 @@
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.zip
+dist/
+build/
+schemas/gschemas.compiled
+
+# Project context / spec — not for the public repo
+CLAUDE.md
+SPEC.md
