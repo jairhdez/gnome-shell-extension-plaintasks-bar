@@ -2,7 +2,7 @@
     "name": "PlainTasks Bar",
     "description": "Show a PlainTasks .todo file in the GNOME top bar: global progress, pending tasks grouped by project, a period selector, last completed task, and a button to open the file in Sublime Text. Reads and writes only the local .todo file; no network.",
     "uuid": "plaintasks-bar@jairhdez",
-    "shell-version": ["49"],
+    "shell-version": ["49", "50"],
     "version": 1,
     "settings-schema": "org.gnome.shell.extensions.plaintasks-bar",
     "url": "https://github.com/jairhdez/gnome-shell-extension-plaintasks-bar"
