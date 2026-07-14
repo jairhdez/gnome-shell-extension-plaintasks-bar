@@ -553,7 +553,19 @@ export default class PlainTasksBarExtension extends Extension {
             logError(e, 'plaintasks-bar: seeding failed');
         }
         this._indicator = new PlainTasksIndicator(this);
-        Main.panel.addToStatusArea('plaintasks-bar', this._indicator);
+        // Agreed panel order, clock -> Quick Settings: claude-voice-control,
+        // claude-meter, plaintasks-bar, net speed. Insert right after the
+        // last of its left-side neighbors already in the panel (index 0
+        // otherwise); load order does not matter, the order converges.
+        const siblings = Main.panel._rightBox.get_children();
+        let position = 0;
+        for (const role of ['claude-voice-control', 'claude-meter']) {
+            const container = Main.panel.statusArea[role]?.container;
+            const index = container ? siblings.indexOf(container) : -1;
+            if (index >= 0)
+                position = Math.max(position, index + 1);
+        }
+        Main.panel.addToStatusArea('plaintasks-bar', this._indicator, position);
     }
 
     disable() {
